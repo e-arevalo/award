@@ -4,6 +4,7 @@
 [![Licencia: CC BY 4.0](https://img.shields.io/badge/Licencia-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json)](https://github.com/astral-sh/uv)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24569585-blue)](https://doi.org/10.5281/zenodo.24569585)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-award--dataset-yellow)](https://huggingface.co/datasets/award-dataset/award)
 
 > **Nota**: Para la documentación principal en inglés, consulte [README.md](README.md).  
@@ -116,6 +117,7 @@ Este paquete de replicabilidad y el conjunto de datos AWARD se distribuyen bajo 
   title     = {AWARD: Agentic Workflow Artifacts and Runs Dataset},
   year      = {2026},
   publisher = {Zenodo / Hugging Face},
+  doi       = {10.5281/zenodo.24569585},
   url       = {https://github.com/e-arevalo/award}
 }
 ```
