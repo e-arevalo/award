@@ -4,15 +4,14 @@
 [![Licencia: CC BY 4.0](https://img.shields.io/badge/Licencia-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json)](https://github.com/astral-sh/uv)
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18439201-blue)](https://doi.org/10.5281/zenodo.18439201)
-[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-award--dataset-yellow)](https://huggingface.co/datasets/award-dataset/award)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-award--dataset-yellow)](https://huggingface.co/datasets/award-dataset/award)
 
 > **Nota**: Para la documentación principal en inglés, consulte [README.md](README.md).  
 > En el marco del proyecto de titulación en la Universidad de La Frontera (UFRO), este conjunto de datos se denomina institucionalmente **CEFA** (*Conjunto Estructurado de Flujos Agénticos*).
 
 ---
 
-## 📌 Resumen
+## Resumen
 
 Este repositorio contiene el **Paquete de Replicabilidad de Ciencia Abierta** para el estudio empírico sobre **GitHub Agentic Workflows (GH-AW)**. Proporciona los manifiestos de control independientes, scripts de validación y cuadernos interactivos Jupyter para contrastar y reproducir los resultados cuantitativos y figuras reportadas en el manuscrito de tesis:
 
@@ -23,7 +22,7 @@ Este repositorio contiene el **Paquete de Replicabilidad de Ciencia Abierta** pa
 
 ---
 
-## 📂 Estructura del Repositorio
+## Estructura del Repositorio
 
 ```text
 award/
@@ -50,7 +49,7 @@ award/
 
 ---
 
-## ⚡ Inicio Rápido
+## Inicio Rápido
 
 Recomendamos utilizar [**uv**](https://docs.astral.sh/uv/) por su velocidad y reproducibilidad estricta.
 
@@ -94,7 +93,7 @@ jupyter lab notebooks/reproduce_results.ipynb
 
 ---
 
-## 📊 Acceso a los Datos
+## Acceso a los Datos
 
 Las tablas del conjunto de datos se encuentran alojadas en Apache Parquet en Hugging Face:
 - **Repositorio**: [`award-dataset/award`](https://huggingface.co/datasets/award-dataset/award)
@@ -103,13 +102,13 @@ Las tablas del conjunto de datos se encuentran alojadas en Apache Parquet en Hug
 
 ---
 
-## 📜 Licencia
+## Licencia
 
 Este paquete de replicabilidad y el conjunto de datos AWARD se distribuyen bajo la licencia **Creative Commons Atribución 4.0 Internacional (CC-BY-4.0)**. Véase [LICENSE](LICENSE).
 
 ---
 
-## 📖 Citación
+## Citación
 
 ```bibtex
 @dataset{arevalo2026award,
@@ -117,7 +116,6 @@ Este paquete de replicabilidad y el conjunto de datos AWARD se distribuyen bajo 
   title     = {AWARD: Agentic Workflow Artifacts and Runs Dataset},
   year      = {2026},
   publisher = {Zenodo / Hugging Face},
-  doi       = {10.5281/zenodo.18439201},
   url       = {https://github.com/e-arevalo/award}
 }
 ```

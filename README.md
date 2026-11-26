@@ -4,15 +4,14 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json)](https://github.com/astral-sh/uv)
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18439201-blue)](https://doi.org/10.5281/zenodo.18439201)
-[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-award--dataset-yellow)](https://huggingface.co/datasets/award-dataset/award)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-award--dataset-yellow)](https://huggingface.co/datasets/award-dataset/award)
 
 > **Note**: For Spanish documentation, please see [README.es.md](README.es.md).  
 > In the institutional context of Universidad de La Frontera (UFRO), this dataset is designated as **CEFA** (*Conjunto Estructurado de Flujos Agénticos*).
 
 ---
 
-## 📌 Overview
+## Overview
 
 This repository hosts the **Open Science Replication Package** for the empirical study on **GitHub Agentic Workflows (GH-AW)**. It provides independent scripts, ground-truth control manifests, and interactive Jupyter notebooks allowing researchers to verify and reproduce all quantitative tables and figures reported in the study:
 
@@ -23,7 +22,7 @@ This repository hosts the **Open Science Replication Package** for the empirical
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```text
 award/
@@ -50,7 +49,7 @@ award/
 
 ---
 
-## ⚡ Quickstart
+## Quickstart
 
 We recommend using [**uv**](https://docs.astral.sh/uv/) for ultra-fast, reproducible dependency management.
 
@@ -94,7 +93,7 @@ jupyter lab notebooks/reproduce_results.ipynb
 
 ---
 
-## 📊 Dataset Access
+## Dataset Access
 
 The dataset tables are hosted in Apache Parquet format on Hugging Face:
 - **Repository**: [`award-dataset/award`](https://huggingface.co/datasets/award-dataset/award)
@@ -103,13 +102,13 @@ The dataset tables are hosted in Apache Parquet format on Hugging Face:
 
 ---
 
-## 📜 License
+## License
 
 This replication package and the accompanying AWARD dataset are licensed under the **Creative Commons Attribution 4.0 International License (CC-BY-4.0)**. See [LICENSE](LICENSE) for full details.
 
 ---
 
-## 📖 Citation
+## Citation
 
 If you use the AWARD dataset or this replication package in your research, please cite:
 
@@ -119,7 +118,6 @@ If you use the AWARD dataset or this replication package in your research, pleas
   title     = {AWARD: Agentic Workflow Artifacts and Runs Dataset},
   year      = {2026},
   publisher = {Zenodo / Hugging Face},
-  doi       = {10.5281/zenodo.18439201},
   url       = {https://github.com/e-arevalo/award}
 }
 ```
