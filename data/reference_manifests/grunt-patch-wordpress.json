@@ -1,0 +1,11 @@
+{
+  "repo_name": "grunt-patch-wordpress",
+  "expected_commits_traversed": 165,
+  "control_commit": "73d7bf49d6726fc1a8f49af3c82983fe89d3801f",
+  "repo_url": "https://github.com/wordpress/grunt-patch-wordpress.git",
+  "expected_repositories": 1,
+  "expected_histories": 1,
+  "expected_md_snapshots": 1,
+  "expected_md_versions": 3,
+  "expected_lock_snapshots": 3
+}

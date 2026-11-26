@@ -1,0 +1,11 @@
+{
+  "repo_name": "beam",
+  "expected_commits_traversed": 46,
+  "control_commit": "e1e3af92829f13caf0f9b586518e782d82004f34",
+  "repo_url": "https://github.com/dedac/beam.git",
+  "expected_repositories": 1,
+  "expected_histories": 2,
+  "expected_md_snapshots": 3,
+  "expected_md_versions": 3,
+  "expected_lock_snapshots": 3
+}

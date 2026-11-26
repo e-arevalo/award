@@ -1,0 +1,8 @@
+title: "AWARD: Agentic Workflow Artifacts and Runs Dataset"
+description: "An Open Science Replication Package and Curated Corpus for GitHub Agentic Workflows"
+baseurl: ""
+url: "https://e-arevalo.github.io/award-replication"
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag

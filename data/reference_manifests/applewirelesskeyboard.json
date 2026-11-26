@@ -1,0 +1,11 @@
+{
+  "repo_name": "applewirelesskeyboard",
+  "expected_commits_traversed": 74,
+  "control_commit": "323a425c9d93762e0e5c25b8c7fd07b9f6f6e2ff",
+  "repo_url": "https://github.com/uxsoft/applewirelesskeyboard.git",
+  "expected_repositories": 1,
+  "expected_histories": 1,
+  "expected_md_snapshots": 2,
+  "expected_md_versions": 2,
+  "expected_lock_snapshots": 2
+}

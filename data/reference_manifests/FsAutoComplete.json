@@ -1,0 +1,11 @@
+{
+  "repo_name": "FsAutoComplete",
+  "expected_commits_traversed": 2077,
+  "control_commit": "8d22509a91d672fc5ec5a4559ca9f14c35695c63",
+  "repo_url": "https://github.com/fsharp/FsAutoComplete.git",
+  "expected_repositories": 1,
+  "expected_histories": 3,
+  "expected_md_snapshots": 32,
+  "expected_md_versions": 37,
+  "expected_lock_snapshots": 35
+}

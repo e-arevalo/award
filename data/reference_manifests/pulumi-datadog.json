@@ -1,0 +1,11 @@
+{
+  "repo_name": "pulumi-datadog",
+  "expected_commits_traversed": 740,
+  "control_commit": "d86c52ebb819856a99b9aea673883329d8dd0a59",
+  "repo_url": "https://github.com/pulumi/pulumi-datadog.git",
+  "expected_repositories": 1,
+  "expected_histories": 4,
+  "expected_md_snapshots": 4,
+  "expected_md_versions": 56,
+  "expected_lock_snapshots": 54
+}

@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="description"
+        content="AWARD: Agentic Workflow Artifacts and Runs Dataset - A Curated Empirical Corpus of 288 Repositories and 216,657 Relational Artifacts for GitHub Agentic Workflows.">
+  <meta name="keywords" content="GitHub Actions, Agentic Workflows, GH-AW, Software Engineering Dataset, Empirical Study, AI Agents">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AWARD: Agentic Workflow Artifacts and Runs Dataset</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+
+  <!-- Bulma & FontAwesome -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Academic Project Page CSS -->
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="icon" href="images/logoufro.png">
+</head>
+<body>
+
+  <!-- Hero Header -->
+  <section class="hero publication-header">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            
+            <h1 class="title is-1 publication-title">
+              AWARD: Agentic Workflow Artifacts and Runs Dataset
+            </h1>
+            <p class="is-size-4 has-text-grey" style="margin-top: -1rem; margin-bottom: 1.5rem;">
+              A Curated Empirical Corpus of 288 Repositories and 216,657 Relational Artifacts for GitHub Agentic Workflows (GH-AW)
+            </p>
+
+            <div class="is-size-5 publication-authors">
+              <span class="author-block">
+                <a href="#">Eduardo Arévalo</a>,
+              </span>
+              <span class="author-block">
+                <a href="#">Pablo Valenzuela</a>
+              </span>
+            </div>
+
+            <div class="is-size-6 publication-authors has-text-grey">
+              <span class="author-block">Universidad de La Frontera, Temuco, Chile</span>
+            </div>
+
+            <div class="column has-text-centered">
+              <div class="publication-links">
+                <!-- Code Link -->
+                <span class="link-block">
+                  <a href="https://github.com/e-arevalo/award"
+                     class="external-link button is-normal is-rounded is-dark" target="_blank" rel="noopener">
+                    <span class="icon"><i class="fab fa-github"></i></span>
+                    <span>GitHub Repo</span>
+                  </a>
+                </span>
+
+                <!-- Hugging Face Dataset -->
+                <span class="link-block">
+                  <a href="https://huggingface.co/datasets/award-dataset/award"
+                     class="external-link button is-normal is-rounded is-dark" target="_blank" rel="noopener">
+                    <span class="icon"><i class="fas fa-database"></i></span>
+                    <span>Hugging Face</span>
+                  </a>
+                </span>
+
+                <!-- Zenodo DOI -->
+                <span class="link-block">
+                  <a href="https://doi.org/10.5281/zenodo.18439201"
+                     class="external-link button is-normal is-rounded is-dark" target="_blank" rel="noopener">
+                    <span class="icon"><i class="fas fa-award"></i></span>
+                    <span>Zenodo DOI</span>
+                  </a>
+                </span>
+
+                <!-- Notebook Link -->
+                <span class="link-block">
+                  <a href="https://github.com/e-arevalo/award/blob/main/notebooks/reproduce_results.ipynb"
+                     class="external-link button is-normal is-rounded is-dark" target="_blank" rel="noopener">
+                    <span class="icon"><i class="fas fa-book-open"></i></span>
+                    <span>Replication Notebook</span>
+                  </a>
+                </span>
+
+                <!-- License -->
+                <span class="link-block">
+                  <a href="https://creativecommons.org/licenses/by/4.0/"
+                     class="external-link button is-normal is-rounded is-dark" target="_blank" rel="noopener">
+                    <span class="icon"><i class="fas fa-balance-scale"></i></span>
+                    <span>CC-BY-4.0</span>
+                  </a>
+                </span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Metric Highlight Cards -->
+  <section class="section" style="padding-top: 0; padding-bottom: 2rem;">
+    <div class="container is-max-desktop">
+      <div class="columns is-multiline is-mobile">
+        <div class="column is-6-mobile is-3-desktop">
+          <div class="metric-box">
+            <div class="metric-number">288</div>
+            <div class="metric-label">Repositories Analyzed</div>
+          </div>
+        </div>
+        <div class="column is-6-mobile is-3-desktop">
+          <div class="metric-box">
+            <div class="metric-number">216,657</div>
+            <div class="metric-label">Relational Records</div>
+          </div>
+        </div>
+        <div class="column is-6-mobile is-3-desktop">
+          <div class="metric-box">
+            <div class="metric-number">710.95 MB</div>
+            <div class="metric-label">Open Parquet Data</div>
+          </div>
+        </div>
+        <div class="column is-6-mobile is-3-desktop">
+          <div class="metric-box">
+            <div class="metric-number">100.0%</div>
+            <div class="metric-label">Fidelity & Traceability</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Abstract Section -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Abstract</h2>
+          <div class="content has-text-justified">
+            <p>
+              Autonomous agentic systems are transitioning software development from conventional deterministic Continuous Integration (CI) towards autonomous orchestration workflows. <strong>GitHub Agentic Workflows (GH-AW)</strong> represent an emerging paradigm where declarative, natural-language specifications drive runtime AI reasoning loops directly within GitHub Actions.
+            </p>
+            <p>
+              <strong>AWARD</strong> (<em>Agentic Workflow Artifacts and Runs Dataset</em>), designated as <strong>CEFA</strong> in the Universidad de La Frontera institutional framework, constitutes the first comprehensive, relational empirical corpus documenting the end-to-end evolution of GH-AW. Capturing Git historical specifications, compiled lockfiles, execution telemetry, and audit artifacts across 288 repositories, AWARD provides a fully reproducible foundation for empirical software engineering studies.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visual Analytics & Findings -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Empirical Findings & Visual Analytics</h2>
+      <div class="content has-text-justified">
+        <p>
+          The dataset captures key structural and evolutionary phenomena in agentic workflows. All distributions and figures are automatically reproduced via our companion DuckDB-powered notebook:
+        </p>
+
+        <!-- Figure 1: Temporal Evolution & Outcomes -->
+        <div class="figure-container">
+          <img src="images/figura_distribucion_cefa.png" alt="Temporal distribution and workflow execution outcomes in AWARD" style="width: 100%;">
+          <p class="figure-caption">
+            <strong>Figure 1</strong>: (a) Monthly temporal distribution (2026) contrasting workflow executions (cap 100/workflow) vs complete Git Markdown versions; (b) Workflow execution outcomes (50.2% success, 26.7% skipped, 19.0% failure).
+          </p>
+        </div>
+
+        <!-- Figure 2: Structural Integrity -->
+        <div class="figure-container" style="margin-top: 2.5rem;">
+          <img src="images/reproduction_structural_figures.png" alt="Structural specifications and compilation integrity" style="width: 100%;">
+          <p class="figure-caption">
+            <strong>Figure 2</strong>: (a) Lockfile compilation synchronization status with source Markdown specification (72.9% In Sync); (b) Markdown frontmatter syntax validity state (54.1% Valid).
+          </p>
+        </div>
+
+        <div class="box" style="margin-top: 1.5rem; background-color: #f8fafc;">
+          <ul>
+            <li><strong>Temporal Dynamics:</strong> Git specification versions peak in July 2026 (4,374 versions), while executions concentrate in September–October due to GitHub Actions API retention policies.</li>
+            <li><strong>Compilation Synchronization:</strong> 72.9% of compiled <code>.lock.yml</code> workflows are synchronized with their source specification; 22.2% show specification divergence.</li>
+            <li><strong>Specification Validity:</strong> 54.1% of unique Markdown snapshots are strictly valid; 45.9% exhibit syntax or schema anomalies during historical evolution.</li>
+            <li><strong>LLM Telemetry:</strong> Captures over 2,145 million tokens across 15,314 traced agent executions, dominated by Claude Sonnet (9,100+ runs).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dataset Structure -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Dataset Architecture & Volumetrics</h2>
+      <div class="content has-text-justified">
+        <p>
+          AWARD organizes all historical and runtime entities into 7 relational tables in Apache Parquet format (Snappy compression):
+        </p>
+        
+        <div class="table-container">
+          <table class="table is-striped is-hoverable is-fullwidth">
+            <thead>
+              <tr>
+                <th>Entity (Parquet Table)</th>
+                <th>Description</th>
+                <th class="num">Records</th>
+                <th class="num">Attributes</th>
+                <th class="num">Storage (MB)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>repository</code></td>
+                <td>Repository metadata and crawl status</td>
+                <td class="num">288</td>
+                <td class="num">12</td>
+                <td class="num">0.04</td>
+              </tr>
+              <tr>
+                <td><code>source_markdown_file_history</code></td>
+                <td>Evolutionary lineage per agentic workflow</td>
+                <td class="num">1,372</td>
+                <td class="num">2</td>
+                <td class="num">0.02</td>
+              </tr>
+              <tr>
+                <td><code>source_markdown_file_snapshot</code></td>
+                <td>Deduplicated unique Markdown contents</td>
+                <td class="num">6,961</td>
+                <td class="num">8</td>
+                <td class="num">61.89</td>
+              </tr>
+              <tr>
+                <td><code>source_markdown_file_version</code></td>
+                <td>Historical specification versions across commits</td>
+                <td class="num">25,618</td>
+                <td class="num">9</td>
+                <td class="num">1.26</td>
+              </tr>
+              <tr>
+                <td><code>lock_file_snapshot</code></td>
+                <td>Compiled workflow snapshots and sync state</td>
+                <td class="num">24,350</td>
+                <td class="num">12</td>
+                <td class="num">632.85</td>
+              </tr>
+              <tr>
+                <td><code>workflow_run</code></td>
+                <td>GitHub Actions execution metadata and status</td>
+                <td class="num">69,865</td>
+                <td class="num">30</td>
+                <td class="num">6.36</td>
+              </tr>
+              <tr>
+                <td><code>workflow_artifact</code></td>
+                <td>Execution audit artifacts and agent logs</td>
+                <td class="num">88,203</td>
+                <td class="num">8</td>
+                <td class="num">8.53</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr style="font-weight: bold; background-color: #f1f5f9;">
+                <td>Total Relational Corpus</td>
+                <td>7 Consolidated Parquet Tables</td>
+                <td class="num">216,657</td>
+                <td class="num">81</td>
+                <td class="num">710.95</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Empirical Quality & Validation -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Empirical Quality & Benchmark Validation</h2>
+      <div class="content has-text-justified">
+        <p>
+          The data collection methodology was evaluated against an independent Ground Truth control set comprising 6 repositories across two difficulty tiers (3,593 commits traversed, 13 workflows, 46 unique snapshots, 109 versions, 105 lockfiles).
+        </p>
+
+        <div class="table-container">
+          <table class="table is-striped is-hoverable is-fullwidth">
+            <thead>
+              <tr>
+                <th>Quality Dimension</th>
+                <th>Target Artifact / Metric</th>
+                <th class="num">Numerator (N)</th>
+                <th class="num">Denominator (D)</th>
+                <th class="num">Rate (%)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td rowspan="3"><strong>Correctness</strong></td>
+                <td><code>source_markdown_file_snapshot</code></td>
+                <td class="num">46</td>
+                <td class="num">46</td>
+                <td class="num">100.0%</td>
+              </tr>
+              <tr>
+                <td><code>source_markdown_file_version</code></td>
+                <td class="num">109</td>
+                <td class="num">109</td>
+                <td class="num">100.0%</td>
+              </tr>
+              <tr>
+                <td><code>lock_file_snapshot</code></td>
+                <td class="num">105</td>
+                <td class="num">105</td>
+                <td class="num">100.0%</td>
+              </tr>
+              <tr>
+                <td rowspan="3"><strong>Completeness</strong></td>
+                <td>Relevant Commit Traversal</td>
+                <td class="num">109</td>
+                <td class="num">109</td>
+                <td class="num">100.0%</td>
+              </tr>
+              <tr>
+                <td>Agentic Workflow Detection</td>
+                <td class="num">13</td>
+                <td class="num">13</td>
+                <td class="num">100.0%</td>
+              </tr>
+              <tr>
+                <td>Compiled Lockfile Capture</td>
+                <td class="num">105</td>
+                <td class="num">105</td>
+                <td class="num">100.0%</td>
+              </tr>
+              <tr>
+                <td rowspan="3"><strong>Traceability</strong></td>
+                <td>Referential Integrity (0 Orphan Foreign Keys)</td>
+                <td class="num">109</td>
+                <td class="num">109</td>
+                <td class="num">100.0%</td>
+              </tr>
+              <tr>
+                <td>Predecessor / Successor Chaining</td>
+                <td class="num">109</td>
+                <td class="num">109</td>
+                <td class="num">100.0%</td>
+              </tr>
+              <tr>
+                <td>SHA-256 Cryptographic Verification</td>
+                <td class="num">151</td>
+                <td class="num">151</td>
+                <td class="num">100.0%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quickstart with uv -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Quickstart</h2>
+      <div class="content has-text-justified">
+        <p>
+          Reproduce all tables and figures in seconds using <a href="https://docs.astral.sh/uv/" target="_blank" rel="noopener"><strong>uv</strong></a>:
+        </p>
+        <pre><code># 1. Clone the replication package
+git clone https://github.com/e-arevalo/award.git
+cd award
+
+# 2. Sync all dependencies
+uv sync
+
+# 3. Launch interactive notebook or execute headless
+uv run jupyter lab notebooks/reproduce_results.ipynb
+# or headless:
+uv run jupyter nbconvert --to notebook --execute notebooks/reproduce_results.ipynb</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- BibTeX Section -->
+  <section class="section" id="BibTeX">
+    <div class="container is-max-desktop content">
+      <h2 class="title is-3 has-text-centered">BibTeX</h2>
+      <pre><code>@dataset{arevalo2026award,
+  author    = {Arévalo, Eduardo and Valenzuela, Pablo},
+  title     = {AWARD: Agentic Workflow Artifacts and Runs Dataset},
+  year      = {2026},
+  publisher = {Zenodo / Hugging Face},
+  doi       = {10.5281/zenodo.18439201},
+  url       = {https://github.com/e-arevalo/award}
+}</code></pre>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="content has-text-centered">
+        <a class="icon-link" href="https://github.com/e-arevalo/award" class="external-link">
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <div class="content has-text-centered">
+            <p>
+              This website is licensed under a <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License (CC-BY-4.0)</a>.
+            </p>
+            <p>
+              Website template adapted from the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template">Academic Project Page Template</a> (Keunhong Park / Nerfies).
+            </p>
+            <p class="is-size-7 has-text-grey">
+              Universidad de La Frontera &bull; Departamento de Ciencias de la Computación e Informática &bull; Temuco, Chile
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "repo_name": "TermBeam",
+  "expected_commits_traversed": 491,
+  "control_commit": "e2623196f1cf23f0a5ddce9d0516d1e1850f2933",
+  "repo_url": "https://github.com/dorlugasigal/TermBeam.git",
+  "expected_repositories": 1,
+  "expected_histories": 2,
+  "expected_md_snapshots": 4,
+  "expected_md_versions": 8,
+  "expected_lock_snapshots": 8
+}
